@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <div class="container">
+                    <div class="header-row">
+                        <div>
+                            <h1>Rock Paper Scissors</h1>
+                            <p class="hint">Tip: press R / P / S or click the cards. Use Enter/Space when a card is focused.</p>
+                        </div>
+                        <div class="auth-row">
+                            <div id="user-info" class="user-info">Not signed in</div>
+                            <button id="signin-btn" class="btn small">Sign In</button>
+                            <button id="signout-btn" class="btn small" style="display:none">Sign Out</button>
+                        </div>
+                    </div>
+
+            <div class="choices-container" aria-label="choices">
+                                <div class="choice" id="rock" title="rock" tabindex="0" role="button" aria-pressed="false">
+                                    <div class="avatar"><img src="./images/rock.png" alt="rock"></div>
+                                    <span class="choice-label">Rock</span>
+                                </div>
+
+                                <div class="choice" id="paper" title="paper" tabindex="0" role="button" aria-pressed="false">
+                                    <div class="avatar"><img src="./images/paper.png" alt="paper"></div>
+                                    <span class="choice-label">Paper</span>
+                                </div>
+
+                                <div class="choice" id="scissors" title="scissors" tabindex="0" role="button" aria-pressed="false">
+                                    <div class="avatar"><img src="./images/scissors.png" alt="scissors"></div>
+                                    <span class="choice-label">Scissors</span>
+                                </div>
+            </div>
+
+            <div class="score-board">
+                <div class="score card user-card">
+                    <p class="score-value" id="user-score">0</p>
+                    <p class="score-label">You</p>
+                </div>
+
+                <div class="vs">VS</div>
+
+                <div class="score card computer-card">
+                    <p class="score-value" id="computer-score">0</p>
+                    <p class="score-label">Computer</p>
+                </div>
+            </div>
+
+            <div class="status-row">
+                <div class="msg-container">
+                    <p id="msg">Make your move!</p>
+                </div>
+
+                <div class="computer-choice">
+                    <p class="small">Computer chose</p>
+                    <img id="computer-choice-img" src="" alt="" />
+                </div>
+            </div>
+
+                    <div class="controls">
+                        <button id="reset-btn" class="btn">Reset</button>
+                        <button id="save-btn" class="btn secondary">Save Score</button>
+                    </div>
+    
+                <!-- Supabase client (UMD build) and local init. Fill your project's URL + anon key in supabase-init.js -->
+                <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js/dist/umd/supabase.min.js"></script>
+                <script src="supabase-init.js"></script>
+        </div>
+<script src="app.js"></script>
+</body> 
+</html>
